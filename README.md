@@ -1,8 +1,8 @@
-# AstroHITL (HITL Feature Lab)
+# AstroHITL
 
 > **中文说明**：本工具在本地浏览器中依据人工标注的类别图训练特征映射，并在原始特征与映射特征上训练分类器或排序器。
 
-HITL Feature Lab is a local web application for labeling images on a category graph and training one feature map from those labels. The same board trains a classifier or a ranker on the original features and on the mapped features.
+AstroHITL is a local web application for labeling images on a category graph and training one feature map from those labels. The same board trains a classifier or a ranker on the original features and on the mapped features.
 
 For the paper, see the [Galaxy10 reproduction guide](docs/galaxy10-experiment-tutorial.md) or [open the DESI-LS and JWST-SPRING samples](datasets/README.md). The two interactive samples are separate from the benchmark.
 
