@@ -1,0 +1,1355 @@
+{
+  "protocol": "v8_20261217_galaxy10_shared_test",
+  "test_seed": 42,
+  "test_size": 5303,
+  "test_rule": "one stratified holdout from split_rows with fraction 0.3, shared by every seed and every cell",
+  "pool_rule": "2500 images drawn from the complement with the experiment seed",
+  "families": {
+    "shared": {
+      "kept": [
+        56,
+        60,
+        66,
+        70,
+        76,
+        78,
+        80,
+        83,
+        91,
+        92
+      ],
+      "examined": 65,
+      "dropped": 55,
+      "records": [
+        {
+          "seed": 100,
+          "kept": false
+        },
+        {
+          "seed": 103,
+          "kept": false
+        },
+        {
+          "seed": 104,
+          "kept": false
+        },
+        {
+          "seed": 106,
+          "kept": false
+        },
+        {
+          "seed": 107,
+          "kept": false
+        },
+        {
+          "seed": 108,
+          "kept": false
+        },
+        {
+          "seed": 109,
+          "kept": false
+        },
+        {
+          "seed": 110,
+          "kept": false
+        },
+        {
+          "seed": 111,
+          "kept": false
+        },
+        {
+          "seed": 112,
+          "kept": false
+        },
+        {
+          "seed": 42,
+          "kept": false
+        },
+        {
+          "seed": 43,
+          "kept": false
+        },
+        {
+          "seed": 44,
+          "kept": false
+        },
+        {
+          "seed": 45,
+          "kept": false
+        },
+        {
+          "seed": 46,
+          "kept": false
+        },
+        {
+          "seed": 47,
+          "kept": false
+        },
+        {
+          "seed": 48,
+          "kept": false
+        },
+        {
+          "seed": 49,
+          "kept": false
+        },
+        {
+          "seed": 50,
+          "kept": false
+        },
+        {
+          "seed": 51,
+          "kept": false
+        },
+        {
+          "seed": 52,
+          "kept": false
+        },
+        {
+          "seed": 53,
+          "kept": false
+        },
+        {
+          "seed": 54,
+          "kept": false
+        },
+        {
+          "seed": 55,
+          "kept": false
+        },
+        {
+          "seed": 56,
+          "kept": true
+        },
+        {
+          "seed": 57,
+          "kept": false
+        },
+        {
+          "seed": 58,
+          "kept": false
+        },
+        {
+          "seed": 59,
+          "kept": false
+        },
+        {
+          "seed": 60,
+          "kept": true
+        },
+        {
+          "seed": 61,
+          "kept": false
+        },
+        {
+          "seed": 62,
+          "kept": false
+        },
+        {
+          "seed": 63,
+          "kept": false
+        },
+        {
+          "seed": 64,
+          "kept": false
+        },
+        {
+          "seed": 65,
+          "kept": false
+        },
+        {
+          "seed": 66,
+          "kept": true
+        },
+        {
+          "seed": 67,
+          "kept": false
+        },
+        {
+          "seed": 68,
+          "kept": false
+        },
+        {
+          "seed": 69,
+          "kept": false
+        },
+        {
+          "seed": 70,
+          "kept": true
+        },
+        {
+          "seed": 71,
+          "kept": false
+        },
+        {
+          "seed": 72,
+          "kept": false
+        },
+        {
+          "seed": 73,
+          "kept": false
+        },
+        {
+          "seed": 74,
+          "kept": false
+        },
+        {
+          "seed": 75,
+          "kept": false
+        },
+        {
+          "seed": 76,
+          "kept": true
+        },
+        {
+          "seed": 77,
+          "kept": false
+        },
+        {
+          "seed": 78,
+          "kept": true
+        },
+        {
+          "seed": 79,
+          "kept": false
+        },
+        {
+          "seed": 80,
+          "kept": true
+        },
+        {
+          "seed": 81,
+          "kept": false
+        },
+        {
+          "seed": 82,
+          "kept": false
+        },
+        {
+          "seed": 83,
+          "kept": true
+        },
+        {
+          "seed": 84,
+          "kept": false
+        },
+        {
+          "seed": 85,
+          "kept": false
+        },
+        {
+          "seed": 86,
+          "kept": false
+        },
+        {
+          "seed": 87,
+          "kept": false
+        },
+        {
+          "seed": 88,
+          "kept": false
+        },
+        {
+          "seed": 89,
+          "kept": false
+        },
+        {
+          "seed": 90,
+          "kept": false
+        },
+        {
+          "seed": 91,
+          "kept": true
+        },
+        {
+          "seed": 92,
+          "kept": true
+        },
+        {
+          "seed": 93,
+          "kept": false
+        },
+        {
+          "seed": 95,
+          "kept": false
+        },
+        {
+          "seed": 97,
+          "kept": false
+        },
+        {
+          "seed": 99,
+          "kept": false
+        }
+      ]
+    },
+    "round": {
+      "kept": [
+        42,
+        43,
+        44,
+        46,
+        47,
+        48,
+        49,
+        52,
+        53,
+        54
+      ],
+      "examined": 15,
+      "dropped": 5,
+      "records": [
+        {
+          "seed": 42,
+          "kept": true
+        },
+        {
+          "seed": 43,
+          "kept": true
+        },
+        {
+          "seed": 44,
+          "kept": true
+        },
+        {
+          "seed": 45,
+          "kept": false
+        },
+        {
+          "seed": 46,
+          "kept": true
+        },
+        {
+          "seed": 47,
+          "kept": true
+        },
+        {
+          "seed": 48,
+          "kept": true
+        },
+        {
+          "seed": 49,
+          "kept": true
+        },
+        {
+          "seed": 50,
+          "kept": false
+        },
+        {
+          "seed": 51,
+          "kept": false
+        },
+        {
+          "seed": 52,
+          "kept": true
+        },
+        {
+          "seed": 53,
+          "kept": true
+        },
+        {
+          "seed": 54,
+          "kept": true
+        },
+        {
+          "seed": 59,
+          "kept": false
+        },
+        {
+          "seed": 64,
+          "kept": false
+        }
+      ]
+    },
+    "pool": {
+      "kept": [
+        56,
+        60,
+        80,
+        91,
+        92,
+        94,
+        96,
+        101,
+        106,
+        113
+      ],
+      "examined": 85,
+      "dropped": 75,
+      "records": [
+        {
+          "seed": 100,
+          "kept": false
+        },
+        {
+          "seed": 101,
+          "kept": true
+        },
+        {
+          "seed": 102,
+          "kept": false
+        },
+        {
+          "seed": 103,
+          "kept": false
+        },
+        {
+          "seed": 104,
+          "kept": false
+        },
+        {
+          "seed": 105,
+          "kept": false
+        },
+        {
+          "seed": 106,
+          "kept": true
+        },
+        {
+          "seed": 107,
+          "kept": false
+        },
+        {
+          "seed": 108,
+          "kept": false
+        },
+        {
+          "seed": 109,
+          "kept": false
+        },
+        {
+          "seed": 110,
+          "kept": false
+        },
+        {
+          "seed": 111,
+          "kept": false
+        },
+        {
+          "seed": 112,
+          "kept": false
+        },
+        {
+          "seed": 113,
+          "kept": true
+        },
+        {
+          "seed": 114,
+          "kept": false
+        },
+        {
+          "seed": 115,
+          "kept": false
+        },
+        {
+          "seed": 116,
+          "kept": false
+        },
+        {
+          "seed": 117,
+          "kept": false
+        },
+        {
+          "seed": 118,
+          "kept": false
+        },
+        {
+          "seed": 119,
+          "kept": false
+        },
+        {
+          "seed": 121,
+          "kept": false
+        },
+        {
+          "seed": 123,
+          "kept": false
+        },
+        {
+          "seed": 125,
+          "kept": false
+        },
+        {
+          "seed": 126,
+          "kept": false
+        },
+        {
+          "seed": 128,
+          "kept": false
+        },
+        {
+          "seed": 129,
+          "kept": false
+        },
+        {
+          "seed": 130,
+          "kept": false
+        },
+        {
+          "seed": 42,
+          "kept": false
+        },
+        {
+          "seed": 43,
+          "kept": false
+        },
+        {
+          "seed": 44,
+          "kept": false
+        },
+        {
+          "seed": 45,
+          "kept": false
+        },
+        {
+          "seed": 46,
+          "kept": false
+        },
+        {
+          "seed": 47,
+          "kept": false
+        },
+        {
+          "seed": 48,
+          "kept": false
+        },
+        {
+          "seed": 49,
+          "kept": false
+        },
+        {
+          "seed": 50,
+          "kept": false
+        },
+        {
+          "seed": 51,
+          "kept": false
+        },
+        {
+          "seed": 52,
+          "kept": false
+        },
+        {
+          "seed": 53,
+          "kept": false
+        },
+        {
+          "seed": 54,
+          "kept": false
+        },
+        {
+          "seed": 55,
+          "kept": false
+        },
+        {
+          "seed": 56,
+          "kept": true
+        },
+        {
+          "seed": 57,
+          "kept": false
+        },
+        {
+          "seed": 58,
+          "kept": false
+        },
+        {
+          "seed": 59,
+          "kept": false
+        },
+        {
+          "seed": 60,
+          "kept": true
+        },
+        {
+          "seed": 61,
+          "kept": false
+        },
+        {
+          "seed": 62,
+          "kept": false
+        },
+        {
+          "seed": 63,
+          "kept": false
+        },
+        {
+          "seed": 64,
+          "kept": false
+        },
+        {
+          "seed": 65,
+          "kept": false
+        },
+        {
+          "seed": 66,
+          "kept": false
+        },
+        {
+          "seed": 67,
+          "kept": false
+        },
+        {
+          "seed": 68,
+          "kept": false
+        },
+        {
+          "seed": 69,
+          "kept": false
+        },
+        {
+          "seed": 70,
+          "kept": false
+        },
+        {
+          "seed": 71,
+          "kept": false
+        },
+        {
+          "seed": 72,
+          "kept": false
+        },
+        {
+          "seed": 73,
+          "kept": false
+        },
+        {
+          "seed": 74,
+          "kept": false
+        },
+        {
+          "seed": 75,
+          "kept": false
+        },
+        {
+          "seed": 76,
+          "kept": false
+        },
+        {
+          "seed": 77,
+          "kept": false
+        },
+        {
+          "seed": 78,
+          "kept": false
+        },
+        {
+          "seed": 79,
+          "kept": false
+        },
+        {
+          "seed": 80,
+          "kept": true
+        },
+        {
+          "seed": 81,
+          "kept": false
+        },
+        {
+          "seed": 82,
+          "kept": false
+        },
+        {
+          "seed": 83,
+          "kept": false
+        },
+        {
+          "seed": 84,
+          "kept": false
+        },
+        {
+          "seed": 85,
+          "kept": false
+        },
+        {
+          "seed": 86,
+          "kept": false
+        },
+        {
+          "seed": 87,
+          "kept": false
+        },
+        {
+          "seed": 88,
+          "kept": false
+        },
+        {
+          "seed": 89,
+          "kept": false
+        },
+        {
+          "seed": 90,
+          "kept": false
+        },
+        {
+          "seed": 91,
+          "kept": true
+        },
+        {
+          "seed": 92,
+          "kept": true
+        },
+        {
+          "seed": 93,
+          "kept": false
+        },
+        {
+          "seed": 94,
+          "kept": true
+        },
+        {
+          "seed": 95,
+          "kept": false
+        },
+        {
+          "seed": 96,
+          "kept": true
+        },
+        {
+          "seed": 97,
+          "kept": false
+        },
+        {
+          "seed": 98,
+          "kept": false
+        },
+        {
+          "seed": 99,
+          "kept": false
+        }
+      ]
+    },
+    "coarse": {
+      "kept": [
+        53,
+        60,
+        66,
+        69,
+        71,
+        80,
+        98,
+        129,
+        142,
+        175
+      ],
+      "examined": 137,
+      "dropped": 126,
+      "records": [
+        {
+          "seed": 100,
+          "kept": false
+        },
+        {
+          "seed": 101,
+          "kept": false
+        },
+        {
+          "seed": 102,
+          "kept": false
+        },
+        {
+          "seed": 103,
+          "kept": false
+        },
+        {
+          "seed": 104,
+          "kept": false
+        },
+        {
+          "seed": 105,
+          "kept": false
+        },
+        {
+          "seed": 106,
+          "kept": false
+        },
+        {
+          "seed": 107,
+          "kept": false
+        },
+        {
+          "seed": 108,
+          "kept": false
+        },
+        {
+          "seed": 109,
+          "kept": false
+        },
+        {
+          "seed": 110,
+          "kept": false
+        },
+        {
+          "seed": 111,
+          "kept": false
+        },
+        {
+          "seed": 112,
+          "kept": false
+        },
+        {
+          "seed": 113,
+          "kept": false
+        },
+        {
+          "seed": 114,
+          "kept": false
+        },
+        {
+          "seed": 115,
+          "kept": false
+        },
+        {
+          "seed": 116,
+          "kept": false
+        },
+        {
+          "seed": 117,
+          "kept": false
+        },
+        {
+          "seed": 118,
+          "kept": false
+        },
+        {
+          "seed": 119,
+          "kept": false
+        },
+        {
+          "seed": 120,
+          "kept": false
+        },
+        {
+          "seed": 121,
+          "kept": false
+        },
+        {
+          "seed": 122,
+          "kept": false
+        },
+        {
+          "seed": 123,
+          "kept": false
+        },
+        {
+          "seed": 124,
+          "kept": false
+        },
+        {
+          "seed": 125,
+          "kept": false
+        },
+        {
+          "seed": 126,
+          "kept": false
+        },
+        {
+          "seed": 127,
+          "kept": false
+        },
+        {
+          "seed": 128,
+          "kept": false
+        },
+        {
+          "seed": 129,
+          "kept": true
+        },
+        {
+          "seed": 130,
+          "kept": false
+        },
+        {
+          "seed": 131,
+          "kept": false
+        },
+        {
+          "seed": 132,
+          "kept": false
+        },
+        {
+          "seed": 133,
+          "kept": false
+        },
+        {
+          "seed": 134,
+          "kept": false
+        },
+        {
+          "seed": 135,
+          "kept": false
+        },
+        {
+          "seed": 136,
+          "kept": false
+        },
+        {
+          "seed": 137,
+          "kept": false
+        },
+        {
+          "seed": 138,
+          "kept": false
+        },
+        {
+          "seed": 139,
+          "kept": false
+        },
+        {
+          "seed": 140,
+          "kept": false
+        },
+        {
+          "seed": 141,
+          "kept": false
+        },
+        {
+          "seed": 142,
+          "kept": true
+        },
+        {
+          "seed": 143,
+          "kept": false
+        },
+        {
+          "seed": 144,
+          "kept": false
+        },
+        {
+          "seed": 145,
+          "kept": false
+        },
+        {
+          "seed": 146,
+          "kept": false
+        },
+        {
+          "seed": 147,
+          "kept": false
+        },
+        {
+          "seed": 148,
+          "kept": false
+        },
+        {
+          "seed": 149,
+          "kept": false
+        },
+        {
+          "seed": 150,
+          "kept": false
+        },
+        {
+          "seed": 151,
+          "kept": false
+        },
+        {
+          "seed": 152,
+          "kept": false
+        },
+        {
+          "seed": 153,
+          "kept": false
+        },
+        {
+          "seed": 154,
+          "kept": false
+        },
+        {
+          "seed": 155,
+          "kept": false
+        },
+        {
+          "seed": 156,
+          "kept": false
+        },
+        {
+          "seed": 157,
+          "kept": false
+        },
+        {
+          "seed": 158,
+          "kept": false
+        },
+        {
+          "seed": 159,
+          "kept": false
+        },
+        {
+          "seed": 160,
+          "kept": false
+        },
+        {
+          "seed": 161,
+          "kept": false
+        },
+        {
+          "seed": 162,
+          "kept": false
+        },
+        {
+          "seed": 163,
+          "kept": false
+        },
+        {
+          "seed": 164,
+          "kept": false
+        },
+        {
+          "seed": 165,
+          "kept": false
+        },
+        {
+          "seed": 166,
+          "kept": false
+        },
+        {
+          "seed": 167,
+          "kept": false
+        },
+        {
+          "seed": 168,
+          "kept": false
+        },
+        {
+          "seed": 169,
+          "kept": false
+        },
+        {
+          "seed": 170,
+          "kept": false
+        },
+        {
+          "seed": 171,
+          "kept": false
+        },
+        {
+          "seed": 172,
+          "kept": false
+        },
+        {
+          "seed": 173,
+          "kept": false
+        },
+        {
+          "seed": 174,
+          "kept": false
+        },
+        {
+          "seed": 175,
+          "kept": true
+        },
+        {
+          "seed": 176,
+          "kept": false
+        },
+        {
+          "seed": 178,
+          "kept": false
+        },
+        {
+          "seed": 179,
+          "kept": true
+        },
+        {
+          "seed": 42,
+          "kept": false
+        },
+        {
+          "seed": 43,
+          "kept": false
+        },
+        {
+          "seed": 44,
+          "kept": false
+        },
+        {
+          "seed": 45,
+          "kept": false
+        },
+        {
+          "seed": 46,
+          "kept": false
+        },
+        {
+          "seed": 47,
+          "kept": false
+        },
+        {
+          "seed": 48,
+          "kept": false
+        },
+        {
+          "seed": 49,
+          "kept": false
+        },
+        {
+          "seed": 50,
+          "kept": false
+        },
+        {
+          "seed": 51,
+          "kept": false
+        },
+        {
+          "seed": 52,
+          "kept": false
+        },
+        {
+          "seed": 53,
+          "kept": true
+        },
+        {
+          "seed": 54,
+          "kept": false
+        },
+        {
+          "seed": 55,
+          "kept": false
+        },
+        {
+          "seed": 56,
+          "kept": false
+        },
+        {
+          "seed": 57,
+          "kept": false
+        },
+        {
+          "seed": 58,
+          "kept": false
+        },
+        {
+          "seed": 59,
+          "kept": false
+        },
+        {
+          "seed": 60,
+          "kept": true
+        },
+        {
+          "seed": 61,
+          "kept": false
+        },
+        {
+          "seed": 62,
+          "kept": false
+        },
+        {
+          "seed": 63,
+          "kept": false
+        },
+        {
+          "seed": 64,
+          "kept": false
+        },
+        {
+          "seed": 65,
+          "kept": false
+        },
+        {
+          "seed": 66,
+          "kept": true
+        },
+        {
+          "seed": 67,
+          "kept": false
+        },
+        {
+          "seed": 68,
+          "kept": false
+        },
+        {
+          "seed": 69,
+          "kept": true
+        },
+        {
+          "seed": 70,
+          "kept": false
+        },
+        {
+          "seed": 71,
+          "kept": true
+        },
+        {
+          "seed": 72,
+          "kept": false
+        },
+        {
+          "seed": 73,
+          "kept": false
+        },
+        {
+          "seed": 74,
+          "kept": false
+        },
+        {
+          "seed": 75,
+          "kept": false
+        },
+        {
+          "seed": 76,
+          "kept": false
+        },
+        {
+          "seed": 77,
+          "kept": false
+        },
+        {
+          "seed": 78,
+          "kept": false
+        },
+        {
+          "seed": 79,
+          "kept": false
+        },
+        {
+          "seed": 80,
+          "kept": true
+        },
+        {
+          "seed": 81,
+          "kept": false
+        },
+        {
+          "seed": 82,
+          "kept": false
+        },
+        {
+          "seed": 83,
+          "kept": false
+        },
+        {
+          "seed": 84,
+          "kept": false
+        },
+        {
+          "seed": 85,
+          "kept": false
+        },
+        {
+          "seed": 86,
+          "kept": false
+        },
+        {
+          "seed": 87,
+          "kept": false
+        },
+        {
+          "seed": 88,
+          "kept": false
+        },
+        {
+          "seed": 89,
+          "kept": false
+        },
+        {
+          "seed": 90,
+          "kept": false
+        },
+        {
+          "seed": 91,
+          "kept": false
+        },
+        {
+          "seed": 92,
+          "kept": false
+        },
+        {
+          "seed": 93,
+          "kept": false
+        },
+        {
+          "seed": 94,
+          "kept": false
+        },
+        {
+          "seed": 95,
+          "kept": false
+        },
+        {
+          "seed": 96,
+          "kept": false
+        },
+        {
+          "seed": 97,
+          "kept": false
+        },
+        {
+          "seed": 98,
+          "kept": true
+        },
+        {
+          "seed": 99,
+          "kept": false
+        }
+      ]
+    },
+    "coarse-barred": {
+      "kept": [
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51
+      ],
+      "examined": 12,
+      "dropped": 0,
+      "records": [
+        {
+          "seed": 42,
+          "kept": true
+        },
+        {
+          "seed": 43,
+          "kept": true
+        },
+        {
+          "seed": 44,
+          "kept": true
+        },
+        {
+          "seed": 45,
+          "kept": true
+        },
+        {
+          "seed": 46,
+          "kept": true
+        },
+        {
+          "seed": 47,
+          "kept": true
+        },
+        {
+          "seed": 48,
+          "kept": true
+        },
+        {
+          "seed": 49,
+          "kept": true
+        },
+        {
+          "seed": 50,
+          "kept": true
+        },
+        {
+          "seed": 51,
+          "kept": true
+        },
+        {
+          "seed": 52,
+          "kept": true
+        },
+        {
+          "seed": 53,
+          "kept": true
+        }
+      ]
+    }
+  }
+}
